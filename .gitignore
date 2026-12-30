@@ -1,0 +1,9 @@
+jogo_remoto/servidor
+jogo_remoto/cliente
+*.o
+*.exe
+*.out
+*.log
+__pycache__/
+*.pyc
+.vscode/
